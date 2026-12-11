@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 import '../../styles/admin/Adminlayout.css';
-import '../../styles/admin/AdminVentes.css';
+import '../../styles/admin/Adminventes.css';
 
 interface Order {
   id: number;

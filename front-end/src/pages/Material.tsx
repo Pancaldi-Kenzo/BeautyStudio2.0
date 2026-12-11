@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
-import '../styles/product.css'; // On utilise directement le même fichier CSS que les produits
+import '../styles/Product.css'; // On utilise directement le même fichier CSS que les produits
 import { useCart } from '../context/useCart';
 
 interface MaterialItem {
